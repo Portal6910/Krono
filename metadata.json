@@ -1,0 +1,6 @@
+{
+  "name": "Krono M1",
+  "description": "Krono M1 ultra-hafif magnezyum kablosuz performans mouse tanıtım ve sipariş deneyimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
